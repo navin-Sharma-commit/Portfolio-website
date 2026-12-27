@@ -1,0 +1,8 @@
+settings.env
+settings.env.txt
+.env
+.env.*
+node_modules/
+.vercel/
+.DS_Store
+*.zip

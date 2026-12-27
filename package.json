@@ -1,0 +1,7 @@
+{
+  "name": "navin-portfolio",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node local-server.mjs", "build": "node build.mjs", "check": "node check-chat.mjs" }
+}
